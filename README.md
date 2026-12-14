@@ -1,4 +1,4 @@
 # Game-Download
-To download the most recent game version
+To download the most recent version of my game
 
-<img width="823" height="465" alt="image" src="https://github.com/user-attachments/assets/3bfb896b-ebfc-4465-a22b-f2aa926207ba" />
+<img width="1503" height="831" alt="0 5 3" src="https://github.com/user-attachments/assets/aa6a036a-d485-4f73-a3a9-74d9d72f62b8" />
